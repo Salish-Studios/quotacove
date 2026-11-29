@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-28T15:31:50.647Z",
+  "fetched": "2026-11-29T15:34:07.218Z",
   "models": {
     "inclusionai/lingsante-3.1-air-vl": {
       "name": "inclusionAI: LingSante 3.1 Air VL",
@@ -279,8 +279,8 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "MoonshotAI: Kimi K3.1 Pro",
-      "in_per_1m": 0.2403,
-      "out_per_1m": 8.4023,
+      "in_per_1m": 0.253,
+      "out_per_1m": 8.8,
       "context": 1048576
     },
     "moonshotai/kimi-k3.1-pro:batch": {
@@ -1264,7 +1264,7 @@
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "NVIDIA: Nemotron 3 Ultra",
       "in_per_1m": 0.5,
-      "out_per_1m": 2.2,
+      "out_per_1m": 2.15,
       "context": 262144
     },
     "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -1647,8 +1647,8 @@
     },
     "qwen/qwen3.5-9b": {
       "name": "Qwen: Qwen3.5-9B",
-      "in_per_1m": 0.085,
-      "out_per_1m": 0.125,
+      "in_per_1m": 0.078,
+      "out_per_1m": 0.114,
       "context": 262144
     },
     "openai/gpt-5.4-pro": {
@@ -2217,8 +2217,8 @@
     },
     "openai/gpt-oss-20b": {
       "name": "OpenAI: gpt-oss-20b",
-      "in_per_1m": 0.03,
-      "out_per_1m": 0.13,
+      "in_per_1m": 0.075,
+      "out_per_1m": 0.3,
       "context": 131072
     },
     "openai/gpt-oss-20b:batch": {
@@ -2298,12 +2298,6 @@
       "in_per_1m": 0.14,
       "out_per_1m": 0.8,
       "context": 262144
-    },
-    "moonshotai/kimi-k2": {
-      "name": "MoonshotAI: Kimi K2 0711",
-      "in_per_1m": 0.57,
-      "out_per_1m": 2.3,
-      "context": 131072
     },
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
       "name": "Venice: Uncensored",
