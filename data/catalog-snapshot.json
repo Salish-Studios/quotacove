@@ -1,11 +1,29 @@
 {
-  "fetched": "2026-11-29T15:34:07.218Z",
+  "fetched": "2026-11-30T19:14:00.021Z",
   "models": {
+    "~moonshotai/kimi-pro-latest": {
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "in_per_1m": 0.2403,
+      "out_per_1m": 8.1523,
+      "context": 1048576
+    },
+    "stepfun/step-5": {
+      "name": "StepFun: Step 5",
+      "in_per_1m": 1,
+      "out_per_1m": 2.7,
+      "context": 1000000
+    },
     "inclusionai/lingsante-3.1-air-vl": {
       "name": "inclusionAI: LingSante 3.1 Air VL",
       "in_per_1m": 0.06,
       "out_per_1m": 0.18,
       "context": 131072
+    },
+    "inclusionai/ling-3.2-air": {
+      "name": "inclusionAI: Ling 3.2 Air",
+      "in_per_1m": 0.5,
+      "out_per_1m": 1,
+      "context": 262144
     },
     "upstage/solar-mini-4-5": {
       "name": "Upstage: Solar Mini 4.5 (Preview)",
@@ -105,8 +123,8 @@
     },
     "tencent/hy4-flash": {
       "name": "Tencent: Hy4 flash",
-      "in_per_1m": 0.035,
-      "out_per_1m": 0.1405,
+      "in_per_1m": 0.07,
+      "out_per_1m": 0.281,
       "context": 1048576
     },
     "qwen/qwen4-max": {
@@ -156,12 +174,6 @@
       "in_per_1m": 1,
       "out_per_1m": 5,
       "context": 1048576
-    },
-    "nex-agi/nex-n2.6": {
-      "name": "Nex AGI: Nex-N2.6",
-      "in_per_1m": 0.12,
-      "out_per_1m": 0.4,
-      "context": 262144
     },
     "thinkingmachines/inkling-2-small": {
       "name": "Thinking Machines: Inkling 2 Small",
@@ -331,18 +343,6 @@
       "out_per_1m": 0.13,
       "context": 262144
     },
-    "moondream/moondream3-preview": {
-      "name": "Moondream: Moondream 3 Preview",
-      "in_per_1m": 0.3,
-      "out_per_1m": 2.5,
-      "context": 32000
-    },
-    "moondream/moondream3.1-9b-a2b": {
-      "name": "Moondream: Moondream 3.1",
-      "in_per_1m": 0.3,
-      "out_per_1m": 2.5,
-      "context": 32000
-    },
     "meta/muse-spark-open": {
       "name": "Meta: Muse Spark Open",
       "in_per_1m": 1.25,
@@ -407,7 +407,7 @@
       "name": "StepFun: Step 5 Preview",
       "in_per_1m": 1,
       "out_per_1m": 2.7,
-      "context": 1000000
+      "context": 262144
     },
     "anthropic/claude-haiku-5.5": {
       "name": "Anthropic: Claude Haiku 5.5",
@@ -709,18 +709,6 @@
       "out_per_1m": 0.15,
       "context": 1048576
     },
-    "nex-agi/nex-n2.5-mini": {
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "in_per_1m": 0.025,
-      "out_per_1m": 0.1,
-      "context": 262144
-    },
-    "nex-agi/nex-n2.5-pro": {
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "in_per_1m": 0.075,
-      "out_per_1m": 0.25,
-      "context": 262144
-    },
     "openai/gpt-6-astra": {
       "name": "OpenAI: GPT-6 Astra",
       "in_per_1m": 10,
@@ -801,8 +789,8 @@
     },
     "tencent/hy4-preview": {
       "name": "Tencent: Hy4 preview",
-      "in_per_1m": 0.834,
-      "out_per_1m": 2.501,
+      "in_per_1m": 0.7506,
+      "out_per_1m": 2.2509,
       "context": 1048576
     },
     "~z-ai/glm-flash-latest": {
@@ -819,8 +807,8 @@
     },
     "z-ai/glm-5.3-flash": {
       "name": "Z.ai: GLM 5.3 Flash",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.5,
+      "in_per_1m": 0.0356,
+      "out_per_1m": 0.0815,
       "context": 1048576
     },
     "z-ai/glm-5.3-flash:batch": {
@@ -855,8 +843,8 @@
     },
     "~z-ai/glm-latest": {
       "name": "Z.ai: GLM Latest",
-      "in_per_1m": 0.0699,
-      "out_per_1m": 1.4,
+      "in_per_1m": 0.0698,
+      "out_per_1m": 1.32,
       "context": 1048576
     },
     "tencent/hy-mt2-7b": {
@@ -933,7 +921,7 @@
     },
     "nvidia/nemotron-3.5-lightning": {
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "in_per_1m": 0.05,
+      "in_per_1m": 0.07,
       "out_per_1m": 0.2,
       "context": 1048576
     },
@@ -966,12 +954,6 @@
       "in_per_1m": 0.24,
       "out_per_1m": 0.96,
       "context": 131072
-    },
-    "inclusionai/ling-3.0-tiny": {
-      "name": "inclusionAI: Ling 3.0 Tiny",
-      "in_per_1m": 0.015,
-      "out_per_1m": 0.045,
-      "context": 262144
     },
     "meta/muse-spark-1.2": {
       "name": "Meta: Muse Spark 1.2",
@@ -1179,8 +1161,8 @@
     },
     "tencent/hy3": {
       "name": "Tencent: Hy3",
-      "in_per_1m": 0.132,
-      "out_per_1m": 0.528,
+      "in_per_1m": 0.0825,
+      "out_per_1m": 0.33,
       "context": 262144
     },
     "anthropic/claude-sonnet-5": {
@@ -1225,16 +1207,10 @@
       "out_per_1m": 6.8,
       "context": 1048576
     },
-    "z-ai/glm-5.2:batch": {
-      "name": "Z.ai: GLM 5.2 (batch)",
-      "in_per_1m": 0.322,
-      "out_per_1m": 0.989,
-      "context": 1048576
-    },
     "moonshotai/kimi-k2.7-code": {
       "name": "MoonshotAI: Kimi K2.7 Code",
-      "in_per_1m": 0.6,
-      "out_per_1m": 3,
+      "in_per_1m": 0.63,
+      "out_per_1m": 3.5,
       "context": 262144
     },
     "~anthropic/claude-fable-latest": {
@@ -1254,12 +1230,6 @@
       "in_per_1m": 5,
       "out_per_1m": 25,
       "context": 1000000
-    },
-    "nvidia/nemotron-3.5-content-safety": {
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "in_per_1m": 0.2,
-      "out_per_1m": 0.2,
-      "context": 131072
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "NVIDIA: Nemotron 3 Ultra",
@@ -1473,8 +1443,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.89,
-      "out_per_1m": 1.5069,
+      "in_per_1m": 0.7268,
+      "out_per_1m": 1.5063,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1521,8 +1491,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "in_per_1m": 0.0675,
-      "out_per_1m": 0.225,
+      "in_per_1m": 0.0765,
+      "out_per_1m": 0.255,
       "context": 262144
     },
     "google/gemma-4-26b-a4b-it:free": {
@@ -1647,8 +1617,8 @@
     },
     "qwen/qwen3.5-9b": {
       "name": "Qwen: Qwen3.5-9B",
-      "in_per_1m": 0.078,
-      "out_per_1m": 0.114,
+      "in_per_1m": 0.085,
+      "out_per_1m": 0.125,
       "context": 262144
     },
     "openai/gpt-5.4-pro": {
@@ -1839,8 +1809,8 @@
     },
     "z-ai/glm-4.7": {
       "name": "Z.ai: GLM 4.7",
-      "in_per_1m": 0.6,
-      "out_per_1m": 2.2,
+      "in_per_1m": 0.4,
+      "out_per_1m": 1.75,
       "context": 204800
     },
     "google/gemini-3-flash-preview": {
@@ -2093,12 +2063,6 @@
       "name": "Anthropic: Claude Sonnet 4.5",
       "in_per_1m": 3,
       "out_per_1m": 15,
-      "context": 1000000
-    },
-    "anthropic/claude-sonnet-4.5:batch": {
-      "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-      "in_per_1m": 1.5,
-      "out_per_1m": 7.5,
       "context": 1000000
     },
     "deepseek/deepseek-v3.2-exp": {
