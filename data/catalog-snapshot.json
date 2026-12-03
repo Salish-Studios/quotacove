@@ -1,6 +1,24 @@
 {
-  "fetched": "2026-12-02T02:31:20.119Z",
+  "fetched": "2026-12-03T07:22:02.983Z",
   "models": {
+    "~recursive/flint-latest:free": {
+      "name": "Recursive: Flint Latest (free)",
+      "in_per_1m": 0,
+      "out_per_1m": 0,
+      "context": 262144
+    },
+    "recursive/flint-v1.1:free": {
+      "name": "Recursive: Flint 1.1 (free)",
+      "in_per_1m": 0,
+      "out_per_1m": 0,
+      "context": 262144
+    },
+    "z-ai/glm-5.4": {
+      "name": "Z.ai: GLM 5.4",
+      "in_per_1m": 1.4,
+      "out_per_1m": 4.4,
+      "context": 1048576
+    },
     "amazon/ergo-1.0": {
       "name": "Amazon Ergo",
       "in_per_1m": 1,
@@ -56,7 +74,7 @@
       "context": 262144
     },
     "upstage/solar-mini-4-5": {
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "in_per_1m": 0.01,
       "out_per_1m": 0.04,
       "context": 524288
@@ -69,8 +87,8 @@
     },
     "xiaomi/mimo-v2.6-flash-mopd": {
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-      "in_per_1m": 0.5,
-      "out_per_1m": 1,
+      "in_per_1m": 0.25,
+      "out_per_1m": 0.5,
       "context": 1048576
     },
     "thinkingmachines/inkling-2-mini": {
@@ -162,12 +180,6 @@
       "in_per_1m": 1.425,
       "out_per_1m": 4.275,
       "context": 1000000
-    },
-    "inclusionai/ling-3.2-flash": {
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "in_per_1m": 0.3,
-      "out_per_1m": 0.9,
-      "context": 1048576
     },
     "google/gemini-4-hydrogen": {
       "name": "Google: Gemini 4 Hydrogen",
@@ -289,6 +301,12 @@
       "out_per_1m": 0.5,
       "context": 1048576
     },
+    "particle-ai/particle-1:free": {
+      "name": "Particle AI: Particle-1 (free)",
+      "in_per_1m": 0,
+      "out_per_1m": 0,
+      "context": 1048576
+    },
     "openai/gpt-6.1-terra-pro": {
       "name": "OpenAI: GPT-6.1 Terra Pro",
       "in_per_1m": 1,
@@ -325,12 +343,6 @@
       "out_per_1m": 5.583,
       "context": 1048576
     },
-    "recursive/flint-v1.0:free": {
-      "name": "Recursive: Flint (free)",
-      "in_per_1m": 0,
-      "out_per_1m": 0,
-      "context": 262144
-    },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
       "in_per_1m": 0.15,
@@ -347,6 +359,12 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
       "in_per_1m": 0.035,
       "out_per_1m": 0.149,
+      "context": 1048576
+    },
+    "deepseek/deepseek-v4.1-flash-1017:tee": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "in_per_1m": 0.3,
+      "out_per_1m": 1.2,
       "context": 1048576
     },
     "elorian/glimpse": {
@@ -426,12 +444,6 @@
       "in_per_1m": 4,
       "out_per_1m": 20,
       "context": 1048576
-    },
-    "stepfun/step-5-preview": {
-      "name": "StepFun: Step 5 Preview",
-      "in_per_1m": 1,
-      "out_per_1m": 2.7,
-      "context": 262144
     },
     "anthropic/claude-haiku-5.5": {
       "name": "Anthropic: Claude Haiku 5.5",
@@ -534,12 +546,6 @@
       "in_per_1m": 3,
       "out_per_1m": 6,
       "context": 262144
-    },
-    "upstage/solar-mini4": {
-      "name": "Upstage: Solar Mini 4",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.2,
-      "context": 524288
     },
     "cohere/command-a-plus": {
       "name": "Cohere: Command A+",
@@ -657,7 +663,7 @@
     },
     "~deepseek/deepseek-pro-latest": {
       "name": "DeepSeek: DeepSeek Pro Latest",
-      "in_per_1m": 0.0999,
+      "in_per_1m": 0.2475,
       "out_per_1m": 4.4,
       "context": 1048576
     },
@@ -665,6 +671,12 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "in_per_1m": 0.02,
       "out_per_1m": 0.2,
+      "context": 1048576
+    },
+    "~deepseek/deepseek-flash-latest:tee": {
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "in_per_1m": 0.3,
+      "out_per_1m": 1.2,
       "context": 1048576
     },
     "inference-net/schematron-v2-turbo": {
@@ -724,7 +736,7 @@
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "in_per_1m": 0.051,
-      "out_per_1m": 0.567,
+      "out_per_1m": 0.48,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash:batch": {
@@ -823,6 +835,12 @@
       "out_per_1m": 0.0815,
       "context": 1048576
     },
+    "~z-ai/glm-flash-latest:tee": {
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "in_per_1m": 0.08,
+      "out_per_1m": 0.5,
+      "context": 1048576
+    },
     "qwen/qwen3.8-flash": {
       "name": "Qwen: Qwen3.8 Flash",
       "in_per_1m": 0.15,
@@ -839,6 +857,12 @@
       "name": "Z.ai: GLM 5.3 Flash (batch)",
       "in_per_1m": 0.023,
       "out_per_1m": 0.068,
+      "context": 1048576
+    },
+    "z-ai/glm-5.3-flash:tee": {
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "in_per_1m": 0.08,
+      "out_per_1m": 0.5,
       "context": 1048576
     },
     "meta/muse-spark-1.2-contributor": {
@@ -867,8 +891,8 @@
     },
     "~z-ai/glm-latest": {
       "name": "Z.ai: GLM Latest",
-      "in_per_1m": 0.0698,
-      "out_per_1m": 1.32,
+      "in_per_1m": 1.2,
+      "out_per_1m": 4,
       "context": 1048576
     },
     "tencent/hy-mt2-7b": {
@@ -879,7 +903,7 @@
     },
     "z-ai/glm-5.3": {
       "name": "Z.ai: GLM 5.3",
-      "in_per_1m": 0.0699,
+      "in_per_1m": 0.0697,
       "out_per_1m": 1.4,
       "context": 1048576
     },
@@ -927,8 +951,8 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "in_per_1m": 0.111,
-      "out_per_1m": 4.3,
+      "in_per_1m": 0.2475,
+      "out_per_1m": 4.4,
       "context": 1048576
     },
     "x-ai/grok-4.6": {
@@ -969,8 +993,8 @@
     },
     "meta/muse-glimmer-30b": {
       "name": "Meta: Muse Glimmer 30B",
-      "in_per_1m": 0.3,
-      "out_per_1m": 1.2,
+      "in_per_1m": 0.25,
+      "out_per_1m": 1.1,
       "context": 131072
     },
     "meta/muse-glimmer-30b:batch": {
@@ -993,8 +1017,8 @@
     },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "in_per_1m": 0.0456,
-      "out_per_1m": 0.27,
+      "in_per_1m": 0.13,
+      "out_per_1m": 0.23,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash-0731:batch": {
@@ -1431,8 +1455,8 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.1,
-      "out_per_1m": 0.89,
+      "in_per_1m": 0.116,
+      "out_per_1m": 0.867,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
@@ -1467,14 +1491,14 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.7539,
-      "out_per_1m": 1.5099,
+      "in_per_1m": 0.8882,
+      "out_per_1m": 1.5082,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
-      "in_per_1m": 0.12,
-      "out_per_1m": 0.17,
+      "in_per_1m": 0.09,
+      "out_per_1m": 0.18,
       "context": 1048576
     },
     "openai/gpt-5.4-image-2": {
@@ -1515,8 +1539,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "in_per_1m": 0.0765,
-      "out_per_1m": 0.255,
+      "in_per_1m": 0.09,
+      "out_per_1m": 0.3,
       "context": 262144
     },
     "google/gemma-4-26b-a4b-it:free": {
@@ -1797,8 +1821,8 @@
     },
     "moonshotai/kimi-k2.5": {
       "name": "MoonshotAI: Kimi K2.5",
-      "in_per_1m": 0.6,
-      "out_per_1m": 3,
+      "in_per_1m": 0.5,
+      "out_per_1m": 2.5,
       "context": 262144
     },
     "writer/palmyra-x5": {
@@ -1835,7 +1859,7 @@
       "name": "Z.ai: GLM 4.7",
       "in_per_1m": 0.4,
       "out_per_1m": 1.75,
-      "context": 204800
+      "context": 202752
     },
     "google/gemini-3-flash-preview": {
       "name": "Google: Gemini 3 Flash Preview",
@@ -2125,12 +2149,6 @@
       "out_per_1m": 1.1,
       "context": 262144
     },
-    "moonshotai/kimi-k2-0905": {
-      "name": "MoonshotAI: Kimi K2 0905",
-      "in_per_1m": 0.6,
-      "out_per_1m": 2.5,
-      "context": 262144
-    },
     "nousresearch/hermes-4-405b": {
       "name": "Nous: Hermes 4 405B",
       "in_per_1m": 1,
@@ -2338,7 +2356,7 @@
     "deepseek/deepseek-r1-0528": {
       "name": "DeepSeek: R1 0528",
       "in_per_1m": 0.5,
-      "out_per_1m": 2.18,
+      "out_per_1m": 2.15,
       "context": 163840
     },
     "meta-llama/llama-guard-4-12b": {
@@ -2377,12 +2395,6 @@
       "out_per_1m": 4,
       "context": 200000
     },
-    "openai/o4-mini:batch": {
-      "name": "OpenAI: o4 Mini (batch)",
-      "in_per_1m": 0.55,
-      "out_per_1m": 2.2,
-      "context": 200000
-    },
     "openai/gpt-4.1": {
       "name": "OpenAI: GPT-4.1",
       "in_per_1m": 2,
@@ -2411,12 +2423,6 @@
       "name": "OpenAI: GPT-4.1 Nano",
       "in_per_1m": 0.1,
       "out_per_1m": 0.4,
-      "context": 1047576
-    },
-    "openai/gpt-4.1-nano:batch": {
-      "name": "OpenAI: GPT-4.1 Nano (batch)",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.2,
       "context": 1047576
     },
     "meta-llama/llama-4-maverick": {
@@ -2520,12 +2526,6 @@
       "in_per_1m": 0.26,
       "out_per_1m": 0.78,
       "context": 1000000
-    },
-    "openai/o3-mini:batch": {
-      "name": "OpenAI: o3 Mini (batch)",
-      "in_per_1m": 0.55,
-      "out_per_1m": 2.2,
-      "context": 200000
     },
     "mistralai/mistral-small-24b-instruct-2501": {
       "name": "Mistral: Mistral Small 3",
@@ -2712,12 +2712,6 @@
       "in_per_1m": 2,
       "out_per_1m": 6,
       "context": 65536
-    },
-    "openai/gpt-4-turbo:batch": {
-      "name": "OpenAI: GPT-4 Turbo (batch)",
-      "in_per_1m": 5,
-      "out_per_1m": 15,
-      "context": 128000
     },
     "mistralai/mistral-large": {
       "name": "Mistral Large",
