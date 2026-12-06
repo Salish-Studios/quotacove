@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T15:38:20.825Z",
+  "fetched": "2026-12-06T15:40:04.756Z",
   "models": {
     "stealth/tinsel-alpha": {
       "name": "Tinsel Alpha",
@@ -376,7 +376,7 @@
     "moonshotai/kimi-k3.1-pro": {
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "in_per_1m": 0.253,
-      "out_per_1m": 8.8,
+      "out_per_1m": 8.1,
       "context": 1048576
     },
     "moonshotai/kimi-k3.1-pro:batch": {
@@ -1059,8 +1059,8 @@
     },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "in_per_1m": 0.0458,
-      "out_per_1m": 0.27,
+      "in_per_1m": 0.06,
+      "out_per_1m": 0.18,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash-0731:batch": {
@@ -1497,8 +1497,8 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.102,
-      "out_per_1m": 0.765,
+      "in_per_1m": 0.12,
+      "out_per_1m": 0.9,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
@@ -1707,8 +1707,8 @@
     },
     "qwen/qwen3.5-9b": {
       "name": "Qwen: Qwen3.5-9B",
-      "in_per_1m": 0.083,
-      "out_per_1m": 0.122,
+      "in_per_1m": 0.085,
+      "out_per_1m": 0.125,
       "context": 262144
     },
     "openai/gpt-5.4-pro": {
@@ -1950,12 +1950,6 @@
       "in_per_1m": 0.875,
       "out_per_1m": 7,
       "context": 400000
-    },
-    "mistralai/devstral-2512": {
-      "name": "Mistral: Devstral 2 2512",
-      "in_per_1m": 0.4,
-      "out_per_1m": 2,
-      "context": 262144
     },
     "relace/relace-search": {
       "name": "Relace: Relace Search",
@@ -2259,8 +2253,8 @@
     },
     "openai/gpt-oss-20b": {
       "name": "OpenAI: gpt-oss-20b",
-      "in_per_1m": 0.17,
-      "out_per_1m": 0.36,
+      "in_per_1m": 0.03,
+      "out_per_1m": 0.13,
       "context": 131072
     },
     "openai/gpt-oss-20b:batch": {
@@ -2545,12 +2539,6 @@
       "out_per_1m": 8,
       "context": 128000
     },
-    "mistralai/mistral-saba": {
-      "name": "Mistral: Saba",
-      "in_per_1m": 0.2,
-      "out_per_1m": 0.6,
-      "context": 32768
-    },
     "aion-labs/aion-rp-llama-3.1-8b": {
       "name": "AionLabs: Aion-RP 1.0 (8B)",
       "in_per_1m": 0.8,
@@ -2589,8 +2577,8 @@
     },
     "deepseek/deepseek-chat": {
       "name": "DeepSeek: DeepSeek V3",
-      "in_per_1m": 0.2574,
-      "out_per_1m": 1.0287,
+      "in_per_1m": 0.32,
+      "out_per_1m": 0.89,
       "context": 163840
     },
     "cohere/command-r7b-12-2024": {
@@ -2628,12 +2616,6 @@
       "in_per_1m": 2.5,
       "out_per_1m": 10,
       "context": 128000
-    },
-    "mistralai/mistral-large-2407": {
-      "name": "Mistral Large 2407",
-      "in_per_1m": 2,
-      "out_per_1m": 6,
-      "context": 131072
     },
     "qwen/qwen-2.5-coder-32b-instruct": {
       "name": "Qwen2.5 Coder 32B Instruct",
@@ -2743,41 +2725,11 @@
       "out_per_1m": 5,
       "context": 128000
     },
-    "mistralai/mixtral-8x22b-instruct": {
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "in_per_1m": 2,
-      "out_per_1m": 6,
-      "context": 65536
-    },
-    "mistralai/mistral-large": {
-      "name": "Mistral Large",
-      "in_per_1m": 2,
-      "out_per_1m": 6,
-      "context": 128000
-    },
-    "openai/gpt-3.5-turbo-0613": {
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "in_per_1m": 1,
-      "out_per_1m": 2,
-      "context": 4095
-    },
-    "openai/gpt-3.5-turbo-16k": {
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "in_per_1m": 3,
-      "out_per_1m": 4,
-      "context": 16385
-    },
     "gryphe/mythomax-l2-13b": {
       "name": "MythoMax 13B",
       "in_per_1m": 0.08,
       "out_per_1m": 0.11,
       "context": 4096
-    },
-    "openai/gpt-4": {
-      "name": "OpenAI: GPT-4",
-      "in_per_1m": 30,
-      "out_per_1m": 60,
-      "context": 8191
     },
     "openrouter/auto": {
       "name": "Auto Router",
