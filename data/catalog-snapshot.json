@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T15:40:04.756Z",
+  "fetched": "2026-12-07T19:34:28.756Z",
   "models": {
     "stealth/tinsel-alpha": {
       "name": "Tinsel Alpha",
@@ -81,8 +81,8 @@
     },
     "inclusionai/lingsante-3.1-air-vl": {
       "name": "inclusionAI: LingSante 3.1 Air VL",
-      "in_per_1m": 0.06,
-      "out_per_1m": 0.18,
+      "in_per_1m": 0.12,
+      "out_per_1m": 0.36,
       "context": 131072
     },
     "inclusionai/ling-3.2-air": {
@@ -105,8 +105,8 @@
     },
     "xiaomi/mimo-v2.6-flash-mopd": {
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-      "in_per_1m": 0.25,
-      "out_per_1m": 0.5,
+      "in_per_1m": 0.5,
+      "out_per_1m": 1,
       "context": 1048576
     },
     "thinkingmachines/inkling-2-mini": {
@@ -199,6 +199,12 @@
       "out_per_1m": 4.275,
       "context": 1000000
     },
+    "inclusionai/ling-3.2-flash": {
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "in_per_1m": 0.3,
+      "out_per_1m": 0.9,
+      "context": 262144
+    },
     "google/gemini-4-hydrogen": {
       "name": "Google: Gemini 4 Hydrogen",
       "in_per_1m": 1.5,
@@ -211,10 +217,10 @@
       "out_per_1m": 3.75,
       "context": 1048576
     },
-    "baidu/ernie-5.5-flash-preview:free": {
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "in_per_1m": 0,
-      "out_per_1m": 0,
+    "baidu/ernie-5.5-flash-preview": {
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "in_per_1m": 0.28,
+      "out_per_1m": 1.13,
       "context": 1024000
     },
     "baidu/ernie-light-dt-1.0-intl": {
@@ -705,7 +711,7 @@
     },
     "~deepseek/deepseek-pro-latest": {
       "name": "DeepSeek: DeepSeek Pro Latest",
-      "in_per_1m": 0.1307,
+      "in_per_1m": 0.1259,
       "out_per_1m": 4.4,
       "context": 1048576
     },
@@ -874,7 +880,7 @@
     "~z-ai/glm-flash-latest": {
       "name": "Z.ai: GLM Flash Latest",
       "in_per_1m": 0.0356,
-      "out_per_1m": 0.0815,
+      "out_per_1m": 0.0784,
       "context": 1048576
     },
     "~z-ai/glm-flash-latest:tee": {
@@ -891,8 +897,8 @@
     },
     "z-ai/glm-5.3-flash": {
       "name": "Z.ai: GLM 5.3 Flash",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.5,
+      "in_per_1m": 0.0356,
+      "out_per_1m": 0.0784,
       "context": 1048576
     },
     "z-ai/glm-5.3-flash:batch": {
@@ -993,7 +999,7 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "in_per_1m": 0.1307,
+      "in_per_1m": 0.1259,
       "out_per_1m": 4.4,
       "context": 1048576
     },
@@ -1251,8 +1257,8 @@
     },
     "tencent/hy3": {
       "name": "Tencent: Hy3",
-      "in_per_1m": 0.132,
-      "out_per_1m": 0.528,
+      "in_per_1m": 0.0825,
+      "out_per_1m": 0.33,
       "context": 262144
     },
     "anthropic/claude-sonnet-5": {
@@ -1323,8 +1329,8 @@
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "NVIDIA: Nemotron 3 Ultra",
-      "in_per_1m": 0.5,
-      "out_per_1m": 2.15,
+      "in_per_1m": 0.25,
+      "out_per_1m": 2,
       "context": 262144
     },
     "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -1497,14 +1503,14 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.12,
-      "out_per_1m": 0.9,
+      "in_per_1m": 0.111,
+      "out_per_1m": 0.835,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
       "name": "Qwen: Qwen3.6 27B",
       "in_per_1m": 0.25,
-      "out_per_1m": 2,
+      "out_per_1m": 2.43,
       "context": 262144
     },
     "openai/gpt-5.5-pro": {
@@ -1533,8 +1539,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.89,
-      "out_per_1m": 1.5069,
+      "in_per_1m": 0.7066,
+      "out_per_1m": 1.5357,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1581,8 +1587,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "in_per_1m": 0.0675,
-      "out_per_1m": 0.225,
+      "in_per_1m": 0.0765,
+      "out_per_1m": 0.2295,
       "context": 262144
     },
     "google/gemma-4-26b-a4b-it:free": {
@@ -2512,7 +2518,7 @@
     "google/gemma-3-27b-it": {
       "name": "Google: Gemma 3 27B",
       "in_per_1m": 0.08,
-      "out_per_1m": 0.45,
+      "out_per_1m": 0.16,
       "context": 131072
     },
     "thedrummer/skyfall-36b-v2": {
