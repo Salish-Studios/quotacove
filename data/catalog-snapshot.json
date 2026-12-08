@@ -1,8 +1,14 @@
 {
-  "fetched": "2026-12-07T19:34:28.756Z",
+  "fetched": "2026-12-08T18:27:31.812Z",
   "models": {
-    "stealth/tinsel-alpha": {
-      "name": "Tinsel Alpha",
+    "google/gemini-nano-banana-3": {
+      "name": "Google: Nano Banana 3",
+      "in_per_1m": 1.5,
+      "out_per_1m": 7.5,
+      "context": 131072
+    },
+    "meta/muse-ember-1.1:free": {
+      "name": "Meta: Muse Ember 1.1 (free)",
       "in_per_1m": 0,
       "out_per_1m": 0,
       "context": 1048576
@@ -11,6 +17,12 @@
       "name": "Qwen: Qwen4 35B A3B",
       "in_per_1m": 0.06,
       "out_per_1m": 0.36,
+      "context": 1048576
+    },
+    "qwen/qwen4-35b-a3b:tee": {
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "in_per_1m": 0.039,
+      "out_per_1m": 0.29,
       "context": 1048576
     },
     "minimax/minimax-m4": {
@@ -41,6 +53,12 @@
       "name": "Amazon Ergo",
       "in_per_1m": 1,
       "out_per_1m": 3,
+      "context": 1048576
+    },
+    "amazon/ergo-1.0:tee": {
+      "name": "Amazon Ergo (TEE)",
+      "in_per_1m": 0.765,
+      "out_per_1m": 2.385,
       "context": 1048576
     },
     "scaledown/toolcall:free": {
@@ -114,6 +132,12 @@
       "in_per_1m": 0.06,
       "out_per_1m": 0.24,
       "context": 1048576
+    },
+    "thinkingmachines/inkling-2-mini:tee": {
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "in_per_1m": 0.0241,
+      "out_per_1m": 0.0965,
+      "context": 262144
     },
     "radixark/daisyrose-27b": {
       "name": "RadixArk: DaisyRose 27B",
@@ -511,6 +535,12 @@
       "out_per_1m": 7.5,
       "context": 65536
     },
+    "google/gemini-nano-banana-2.1:batch": {
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "in_per_1m": 0.75,
+      "out_per_1m": 3.75,
+      "context": 65536
+    },
     "mistralai/mistral-large-4-0": {
       "name": "Mistral: Mistral Large 4",
       "in_per_1m": 0.7,
@@ -783,7 +813,7 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "in_per_1m": 0.0503,
+      "in_per_1m": 0.05,
       "out_per_1m": 0.48,
       "context": 1048576
     },
@@ -879,7 +909,7 @@
     },
     "~z-ai/glm-flash-latest": {
       "name": "Z.ai: GLM Flash Latest",
-      "in_per_1m": 0.0356,
+      "in_per_1m": 0.0399,
       "out_per_1m": 0.0784,
       "context": 1048576
     },
@@ -891,13 +921,13 @@
     },
     "qwen/qwen3.8-flash": {
       "name": "Qwen: Qwen3.8 Flash",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.47,
+      "in_per_1m": 0.113,
+      "out_per_1m": 0.382,
       "context": 1000000
     },
     "z-ai/glm-5.3-flash": {
       "name": "Z.ai: GLM 5.3 Flash",
-      "in_per_1m": 0.0356,
+      "in_per_1m": 0.0399,
       "out_per_1m": 0.0784,
       "context": 1048576
     },
@@ -973,6 +1003,12 @@
       "out_per_1m": 2,
       "context": 262144
     },
+    "qwen/qwen3.8-27b:tee": {
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "in_per_1m": 0.034,
+      "out_per_1m": 1.25,
+      "context": 262144
+    },
     "google/gemini-3.7-flash": {
       "name": "Google: Gemini 3.7 Flash",
       "in_per_1m": 0.75,
@@ -1019,7 +1055,7 @@
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "in_per_1m": 0.06,
       "out_per_1m": 0.16,
-      "context": 262144
+      "context": 1048576
     },
     "nvidia/nemotron-3.5-lightning:free": {
       "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
@@ -1065,8 +1101,8 @@
     },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "in_per_1m": 0.06,
-      "out_per_1m": 0.18,
+      "in_per_1m": 0.0458,
+      "out_per_1m": 0.27,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash-0731:batch": {
@@ -1221,8 +1257,8 @@
     },
     "openai/gpt-5.6-sol": {
       "name": "OpenAI: GPT-5.6 Sol",
-      "in_per_1m": 5,
-      "out_per_1m": 30,
+      "in_per_1m": 5.5,
+      "out_per_1m": 33,
       "context": 1050000
     },
     "openai/gpt-5.6-sol:batch": {
@@ -1277,6 +1313,12 @@
       "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
       "in_per_1m": 0.25,
       "out_per_1m": 1.5,
+      "context": 65536
+    },
+    "google/gemini-3.1-flash-lite-image:batch": {
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "in_per_1m": 0.125,
+      "out_per_1m": 0.75,
       "context": 65536
     },
     "sakana/fugu-ultra": {
@@ -1341,8 +1383,8 @@
     },
     "qwen/qwen3.7-plus": {
       "name": "Qwen: Qwen3.7 Plus",
-      "in_per_1m": 0.32,
-      "out_per_1m": 1.28,
+      "in_per_1m": 0.2208,
+      "out_per_1m": 0.8808,
       "context": 1000000
     },
     "qwen/qwen3.7-plus:batch": {
@@ -1503,13 +1545,19 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.111,
-      "out_per_1m": 0.835,
+      "in_per_1m": 0.115,
+      "out_per_1m": 0.864,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
       "name": "Qwen: Qwen3.6 27B",
-      "in_per_1m": 0.25,
+      "in_per_1m": 0.249,
+      "out_per_1m": 2.43,
+      "context": 262144
+    },
+    "qwen/qwen3.6-27b:tee": {
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "in_per_1m": 0.249,
       "out_per_1m": 2.43,
       "context": 262144
     },
@@ -1539,8 +1587,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.7066,
-      "out_per_1m": 1.5357,
+      "in_per_1m": 0.737,
+      "out_per_1m": 1.5087,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1581,20 +1629,32 @@
     },
     "z-ai/glm-5.1": {
       "name": "Z.ai: GLM 5.1",
-      "in_per_1m": 1.4,
-      "out_per_1m": 4.4,
+      "in_per_1m": 0.7644,
+      "out_per_1m": 2.4024,
       "context": 204800
+    },
+    "z-ai/glm-5.1:tee": {
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "in_per_1m": 0.765,
+      "out_per_1m": 2.475,
+      "context": 202752
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "in_per_1m": 0.0765,
-      "out_per_1m": 0.2295,
+      "in_per_1m": 0.09,
+      "out_per_1m": 0.27,
       "context": 262144
     },
     "google/gemma-4-26b-a4b-it:free": {
       "name": "Google: Gemma 4 26B A4B  (free)",
       "in_per_1m": 0,
       "out_per_1m": 0,
+      "context": 262144
+    },
+    "google/gemma-4-26b-a4b-it:tee": {
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "in_per_1m": 0.0433,
+      "out_per_1m": 0.159,
       "context": 262144
     },
     "google/gemma-4-31b-it": {
@@ -1608,6 +1668,12 @@
       "in_per_1m": 0,
       "out_per_1m": 0,
       "context": 262144
+    },
+    "google/gemma-4-31b-it:tee": {
+      "name": "Google: Gemma 4 31B (TEE)",
+      "in_per_1m": 0.096,
+      "out_per_1m": 0.296,
+      "context": 131072
     },
     "qwen/qwen3.6-plus": {
       "name": "Qwen: Qwen3.6 Plus",
@@ -1713,8 +1779,8 @@
     },
     "qwen/qwen3.5-9b": {
       "name": "Qwen: Qwen3.5-9B",
-      "in_per_1m": 0.085,
-      "out_per_1m": 0.125,
+      "in_per_1m": 0.083,
+      "out_per_1m": 0.122,
       "context": 262144
     },
     "openai/gpt-5.4-pro": {
@@ -1769,6 +1835,12 @@
       "name": "Qwen: Qwen3.5-27B",
       "in_per_1m": 0.26,
       "out_per_1m": 2.6,
+      "context": 262144
+    },
+    "qwen/qwen3.5-27b:tee": {
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "in_per_1m": 0.18,
+      "out_per_1m": 1.5,
       "context": 262144
     },
     "qwen/qwen3.5-122b-a10b": {
@@ -2064,12 +2136,6 @@
       "in_per_1m": 0.25,
       "out_per_1m": 2,
       "context": 400000
-    },
-    "amazon/nova-premier-v1": {
-      "name": "Amazon: Nova Premier 1.0",
-      "in_per_1m": 2.5,
-      "out_per_1m": 12.5,
-      "context": 1000000
     },
     "perplexity/sonar-pro-search": {
       "name": "Perplexity: Sonar Pro Search",
@@ -2381,7 +2447,7 @@
       "name": "Mistral: Mistral Small 3.2 24B",
       "in_per_1m": 0.075,
       "out_per_1m": 0.2,
-      "context": 256000
+      "context": 131072
     },
     "openai/o3-pro": {
       "name": "OpenAI: o3 Pro",
@@ -2493,8 +2559,8 @@
     },
     "google/gemma-3-4b-it": {
       "name": "Google: Gemma 3 4B",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.1,
+      "in_per_1m": 0.04,
+      "out_per_1m": 0.05,
       "context": 131072
     },
     "google/gemma-3-12b-it": {
