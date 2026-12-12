@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T23:31:30.305Z",
+  "fetched": "2026-12-12T22:11:59.119Z",
   "models": {
     "openai/gpt-6.3-astra": {
       "name": "OpenAI: GPT-6.3 Astra",
@@ -33,8 +33,8 @@
     },
     "qwen/qwen4-35b-a3b:tee": {
       "name": "Qwen: Qwen4 35B A3B (TEE)",
-      "in_per_1m": 0.039,
-      "out_per_1m": 0.29,
+      "in_per_1m": 0.029,
+      "out_per_1m": 0.175,
       "context": 1048576
     },
     "minimax/minimax-m4": {
@@ -69,8 +69,8 @@
     },
     "amazon/ergo-1.0:tee": {
       "name": "Amazon Ergo (TEE)",
-      "in_per_1m": 0.765,
-      "out_per_1m": 2.385,
+      "in_per_1m": 0.6375,
+      "out_per_1m": 1.9875,
       "context": 1048576
     },
     "scaledown/toolcall:free": {
@@ -429,8 +429,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "in_per_1m": 0.045,
-      "out_per_1m": 0.25,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.6,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -819,8 +819,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.48,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.2,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash:batch": {
@@ -921,14 +921,14 @@
     },
     "qwen/qwen3.8-flash": {
       "name": "Qwen: Qwen3.8 Flash",
-      "in_per_1m": 0.113,
-      "out_per_1m": 0.382,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.47,
       "context": 1000000
     },
     "z-ai/glm-5.3-flash": {
       "name": "Z.ai: GLM 5.3 Flash",
-      "in_per_1m": 0.105,
-      "out_per_1m": 0.34,
+      "in_per_1m": 0.074,
+      "out_per_1m": 0.24,
       "context": 1048576
     },
     "z-ai/glm-5.3-flash:batch": {
@@ -993,8 +993,8 @@
     },
     "qwen/qwen3.8-27b": {
       "name": "Qwen: Qwen3.8 27B",
-      "in_per_1m": 0.04,
-      "out_per_1m": 1.35,
+      "in_per_1m": 0.06,
+      "out_per_1m": 1.96,
       "context": 1024000
     },
     "qwen/qwen3.8-27b:batch": {
@@ -1173,14 +1173,14 @@
     },
     "thinkingmachines/inkling": {
       "name": "Thinking Machines: Inkling",
-      "in_per_1m": 1.25,
-      "out_per_1m": 5.0625,
+      "in_per_1m": 1.2,
+      "out_per_1m": 5,
       "context": 1048576
     },
     "moonshotai/kimi-k3": {
       "name": "MoonshotAI: Kimi K3",
-      "in_per_1m": 0.192,
-      "out_per_1m": 15.9,
+      "in_per_1m": 1.5,
+      "out_per_1m": 7.5,
       "context": 1048576
     },
     "moonshotai/kimi-k3:batch": {
@@ -1257,8 +1257,8 @@
     },
     "openai/gpt-5.6-sol": {
       "name": "OpenAI: GPT-5.6 Sol",
-      "in_per_1m": 5,
-      "out_per_1m": 30,
+      "in_per_1m": 5.5,
+      "out_per_1m": 33,
       "context": 1050000
     },
     "openai/gpt-5.6-sol:batch": {
@@ -1539,8 +1539,8 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.116,
-      "out_per_1m": 0.872,
+      "in_per_1m": 0.12,
+      "out_per_1m": 0.9,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
@@ -1581,8 +1581,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.4615,
-      "out_per_1m": 1.5157,
+      "in_per_1m": 0.89,
+      "out_per_1m": 1.5069,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1773,8 +1773,8 @@
     },
     "qwen/qwen3.5-9b": {
       "name": "Qwen: Qwen3.5-9B",
-      "in_per_1m": 0.083,
-      "out_per_1m": 0.122,
+      "in_per_1m": 0.085,
+      "out_per_1m": 0.125,
       "context": 262144
     },
     "openai/gpt-5.4-pro": {
