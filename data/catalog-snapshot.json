@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T22:11:59.119Z",
+  "fetched": "2026-12-13T21:37:41.050Z",
   "models": {
     "openai/gpt-6.3-astra": {
       "name": "OpenAI: GPT-6.3 Astra",
@@ -99,8 +99,8 @@
     },
     "~moonshotai/kimi-pro-latest": {
       "name": "MoonshotAI: Kimi Pro Latest",
-      "in_per_1m": 0.2403,
-      "out_per_1m": 8.1523,
+      "in_per_1m": 0.253,
+      "out_per_1m": 8.1,
       "context": 1048576
     },
     "stepfun/step-5": {
@@ -819,8 +819,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.2,
+      "in_per_1m": 0.14,
+      "out_per_1m": 0.42,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash:batch": {
@@ -910,7 +910,7 @@
     "~z-ai/glm-flash-latest": {
       "name": "Z.ai: GLM Flash Latest",
       "in_per_1m": 0.0356,
-      "out_per_1m": 0.0784,
+      "out_per_1m": 0.0815,
       "context": 1048576
     },
     "~z-ai/glm-flash-latest:tee": {
@@ -993,8 +993,8 @@
     },
     "qwen/qwen3.8-27b": {
       "name": "Qwen: Qwen3.8 27B",
-      "in_per_1m": 0.06,
-      "out_per_1m": 1.96,
+      "in_per_1m": 0.04,
+      "out_per_1m": 1.35,
       "context": 1024000
     },
     "qwen/qwen3.8-27b:batch": {
@@ -1053,8 +1053,8 @@
     },
     "nvidia/nemotron-3.5-lightning": {
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.16,
+      "in_per_1m": 0.02,
+      "out_per_1m": 0.09,
       "context": 1048576
     },
     "nvidia/nemotron-3.5-lightning:free": {
@@ -1077,8 +1077,8 @@
     },
     "meta/muse-glimmer-30b": {
       "name": "Meta: Muse Glimmer 30B",
-      "in_per_1m": 0.3,
-      "out_per_1m": 1.2,
+      "in_per_1m": 0.13,
+      "out_per_1m": 0.9,
       "context": 131072
     },
     "meta/muse-glimmer-30b:batch": {
@@ -1335,8 +1335,8 @@
     },
     "z-ai/glm-5.2": {
       "name": "Z.ai: GLM 5.2",
-      "in_per_1m": 0.007,
-      "out_per_1m": 5.8,
+      "in_per_1m": 0.62,
+      "out_per_1m": 2.42,
       "context": 1048576
     },
     "moonshotai/kimi-k2.7-code": {
@@ -1899,8 +1899,8 @@
     },
     "qwen/qwen3.5-397b-a17b": {
       "name": "Qwen: Qwen3.5 397B A17B",
-      "in_per_1m": 0.45,
-      "out_per_1m": 3,
+      "in_per_1m": 0.6,
+      "out_per_1m": 3.6,
       "context": 262144
     },
     "minimax/minimax-m2.5": {
@@ -1971,8 +1971,8 @@
     },
     "z-ai/glm-4.7": {
       "name": "Z.ai: GLM 4.7",
-      "in_per_1m": 0.4,
-      "out_per_1m": 1.75,
+      "in_per_1m": 0.6,
+      "out_per_1m": 2.2,
       "context": 202752
     },
     "google/gemini-3-flash-preview": {
@@ -2211,8 +2211,8 @@
     },
     "qwen/qwen3-vl-235b-a22b-instruct": {
       "name": "Qwen: Qwen3 VL 235B A22B Instruct",
-      "in_per_1m": 0.21,
-      "out_per_1m": 1.9,
+      "in_per_1m": 0.2,
+      "out_per_1m": 0.88,
       "context": 262144
     },
     "deepseek/deepseek-v3.1-terminus": {
