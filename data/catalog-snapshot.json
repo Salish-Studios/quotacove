@@ -1,10 +1,40 @@
 {
-  "fetched": "2026-12-15T01:45:06.325Z",
+  "fetched": "2026-12-16T02:20:11.561Z",
   "models": {
+    "google/lyria-4": {
+      "name": "Google: Lyria 4",
+      "in_per_1m": 0,
+      "out_per_1m": 0,
+      "context": 1048576
+    },
+    "juice/juice-1": {
+      "name": "MagicPath: Juice 1",
+      "in_per_1m": 4,
+      "out_per_1m": 22,
+      "context": 32000
+    },
+    "qwen/qwen3.8-flash-next": {
+      "name": "Qwen: Qwen3.8 Flash Next",
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.5,
+      "context": 262144
+    },
+    "scaledown/toolcall-fast:free": {
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "in_per_1m": 0,
+      "out_per_1m": 0,
+      "context": 100000
+    },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "in_per_1m": 0.1,
-      "out_per_1m": 0.4,
+      "in_per_1m": 0.3,
+      "out_per_1m": 1.2,
+      "context": 1048576
+    },
+    "deepseek/deepseek-v4.1-flash-1214:batch": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "in_per_1m": 0.05,
+      "out_per_1m": 0.2,
       "context": 1048576
     },
     "openai/gpt-6.3-astra": {
@@ -129,8 +159,8 @@
     },
     "upstage/solar-mini-4-5": {
       "name": "Upstage: Solar Mini 4.5",
-      "in_per_1m": 0.01,
-      "out_per_1m": 0.04,
+      "in_per_1m": 0.03,
+      "out_per_1m": 0.12,
       "context": 524288
     },
     "upstage/solar-pro-4-contributor": {
@@ -285,8 +315,8 @@
     },
     "thinkingmachines/inkling-2-small": {
       "name": "Thinking Machines: Inkling 2 Small",
-      "in_per_1m": 0.3,
-      "out_per_1m": 1,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.5,
       "context": 1048576
     },
     "anthropic/claude-fable-5.2": {
@@ -561,8 +591,8 @@
     },
     "inclusionai/ling-3.1-flash": {
       "name": "inclusionAI: Ling 3.1 Flash",
-      "in_per_1m": 0.3,
-      "out_per_1m": 0.9,
+      "in_per_1m": 0.075,
+      "out_per_1m": 0.225,
       "context": 1048576
     },
     "openai/gpt-6.1-sol-pro": {
@@ -753,14 +783,14 @@
     },
     "~deepseek/deepseek-pro-latest": {
       "name": "DeepSeek: DeepSeek Pro Latest",
-      "in_per_1m": 0.55,
-      "out_per_1m": 2,
+      "in_per_1m": 1.32,
+      "out_per_1m": 3.96,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "in_per_1m": 0.1,
-      "out_per_1m": 0.4,
+      "in_per_1m": 0.3,
+      "out_per_1m": 1.2,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest:tee": {
@@ -816,12 +846,6 @@
       "in_per_1m": 2,
       "out_per_1m": 6,
       "context": 1000000
-    },
-    "inclusionai/ling-3.0-flash-vl": {
-      "name": "inclusionAI: Ling 3.0 Flash VL",
-      "in_per_1m": 0.06,
-      "out_per_1m": 0.18,
-      "context": 131072
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
@@ -915,8 +939,8 @@
     },
     "~z-ai/glm-flash-latest": {
       "name": "Z.ai: GLM Flash Latest",
-      "in_per_1m": 0.042,
-      "out_per_1m": 0.184,
+      "in_per_1m": 0.074,
+      "out_per_1m": 0.24,
       "context": 1048576
     },
     "~z-ai/glm-flash-latest:tee": {
@@ -933,8 +957,8 @@
     },
     "z-ai/glm-5.3-flash": {
       "name": "Z.ai: GLM 5.3 Flash",
-      "in_per_1m": 0.042,
-      "out_per_1m": 0.184,
+      "in_per_1m": 0.074,
+      "out_per_1m": 0.24,
       "context": 1048576
     },
     "z-ai/glm-5.3-flash:batch": {
@@ -1053,8 +1077,8 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "in_per_1m": 0.55,
-      "out_per_1m": 2,
+      "in_per_1m": 1.32,
+      "out_per_1m": 3.96,
       "context": 1048576
     },
     "x-ai/grok-4.6": {
@@ -1197,8 +1221,8 @@
     },
     "moonshotai/kimi-k3": {
       "name": "MoonshotAI: Kimi K3",
-      "in_per_1m": 1.5,
-      "out_per_1m": 7.5,
+      "in_per_1m": 0.192,
+      "out_per_1m": 15.9,
       "context": 1048576
     },
     "moonshotai/kimi-k3:batch": {
@@ -1383,8 +1407,8 @@
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "NVIDIA: Nemotron 3 Ultra",
-      "in_per_1m": 0.3,
-      "out_per_1m": 1.2,
+      "in_per_1m": 0.5,
+      "out_per_1m": 2.2,
       "context": 262144
     },
     "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -1527,8 +1551,8 @@
     },
     "~moonshotai/kimi-latest": {
       "name": "MoonshotAI: Kimi Latest",
-      "in_per_1m": 1.5,
-      "out_per_1m": 7.5,
+      "in_per_1m": 0.192,
+      "out_per_1m": 15.9,
       "context": 1048576
     },
     "~google/gemini-flash-latest": {
@@ -1557,8 +1581,8 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.12,
-      "out_per_1m": 0.9,
+      "in_per_1m": 0.117,
+      "out_per_1m": 0.878,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
@@ -1599,8 +1623,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.7082,
-      "out_per_1m": 1.5013,
+      "in_per_1m": 0.5612,
+      "out_per_1m": 1.5451,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1641,8 +1665,8 @@
     },
     "z-ai/glm-5.1": {
       "name": "Z.ai: GLM 5.1",
-      "in_per_1m": 1.4,
-      "out_per_1m": 4.4,
+      "in_per_1m": 0.9394,
+      "out_per_1m": 2.9524,
       "context": 204800
     },
     "z-ai/glm-5.1:tee": {
@@ -1791,8 +1815,8 @@
     },
     "qwen/qwen3.5-9b": {
       "name": "Qwen: Qwen3.5-9B",
-      "in_per_1m": 0.085,
-      "out_per_1m": 0.125,
+      "in_per_1m": 0.071,
+      "out_per_1m": 0.104,
       "context": 262144
     },
     "openai/gpt-5.4-pro": {
@@ -1839,7 +1863,7 @@
     },
     "qwen/qwen3.5-35b-a3b": {
       "name": "Qwen: Qwen3.5-35B-A3B",
-      "in_per_1m": 0.14,
+      "in_per_1m": 0.15,
       "out_per_1m": 1,
       "context": 262144
     },
@@ -1989,8 +2013,8 @@
     },
     "z-ai/glm-4.7": {
       "name": "Z.ai: GLM 4.7",
-      "in_per_1m": 0.6,
-      "out_per_1m": 2.2,
+      "in_per_1m": 0.4,
+      "out_per_1m": 1.75,
       "context": 202752
     },
     "google/gemini-3-flash-preview": {
@@ -2607,8 +2631,8 @@
     },
     "deepseek/deepseek-chat": {
       "name": "DeepSeek: DeepSeek V3",
-      "in_per_1m": 0.32,
-      "out_per_1m": 0.89,
+      "in_per_1m": 0.2574,
+      "out_per_1m": 1.0287,
       "context": 163840
     },
     "cohere/command-r7b-12-2024": {
