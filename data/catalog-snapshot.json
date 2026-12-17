@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T17:15:06.586Z",
+  "fetched": "2026-12-17T13:06:20.711Z",
   "models": {
     "google/lyria-4": {
       "name": "Google: Lyria 4",
@@ -9,15 +9,9 @@
     },
     "juice/juice-1": {
       "name": "MagicPath: Juice 1",
-      "in_per_1m": 4,
-      "out_per_1m": 22,
+      "in_per_1m": 3.2,
+      "out_per_1m": 17.6,
       "context": 32000
-    },
-    "qwen/qwen3.8-flash-next": {
-      "name": "Qwen: Qwen3.8 Flash Next",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.5,
-      "context": 262144
     },
     "scaledown/toolcall-fast:free": {
       "name": "ScaleDown: Toolcall Fast (free)",
@@ -27,14 +21,14 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.6,
+      "in_per_1m": 0.034,
+      "out_per_1m": 0.46,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "in_per_1m": 0.05,
-      "out_per_1m": 0.2,
+      "out_per_1m": 0.15,
       "context": 1048576
     },
     "openai/gpt-6.3-astra": {
@@ -63,8 +57,8 @@
     },
     "qwen/qwen4-35b-a3b": {
       "name": "Qwen: Qwen4 35B A3B",
-      "in_per_1m": 0.024,
-      "out_per_1m": 0.144,
+      "in_per_1m": 0.02,
+      "out_per_1m": 0.15,
       "context": 1048576
     },
     "qwen/qwen4-35b-a3b:tee": {
@@ -135,7 +129,7 @@
     },
     "~moonshotai/kimi-pro-latest": {
       "name": "MoonshotAI: Kimi Pro Latest",
-      "in_per_1m": 0.21,
+      "in_per_1m": 0.207,
       "out_per_1m": 8.1,
       "context": 1048576
     },
@@ -447,7 +441,7 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "MoonshotAI: Kimi K3.1 Pro",
-      "in_per_1m": 0.21,
+      "in_per_1m": 0.207,
       "out_per_1m": 8.1,
       "context": 1048576
     },
@@ -459,8 +453,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "in_per_1m": 0.075,
-      "out_per_1m": 0.3,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.6,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -489,8 +483,8 @@
     },
     "reflection/beam-1.0-501b-a23b": {
       "name": "Reflection: Beam 1.0 501B A23B",
-      "in_per_1m": 0.3,
-      "out_per_1m": 1,
+      "in_per_1m": 0.125,
+      "out_per_1m": 0.4,
       "context": 1048576
     },
     "prism-ml/ternary-bonsai-2-9b": {
@@ -789,8 +783,8 @@
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.6,
+      "in_per_1m": 0.034,
+      "out_per_1m": 0.46,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest:tee": {
@@ -1035,8 +1029,8 @@
     },
     "qwen/qwen3.8-27b": {
       "name": "Qwen: Qwen3.8 27B",
-      "in_per_1m": 0.035,
-      "out_per_1m": 1.5,
+      "in_per_1m": 0.45,
+      "out_per_1m": 3,
       "context": 1024000
     },
     "qwen/qwen3.8-27b:batch": {
@@ -1407,8 +1401,8 @@
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "NVIDIA: Nemotron 3 Ultra",
-      "in_per_1m": 0.5,
-      "out_per_1m": 2.2,
+      "in_per_1m": 0.3,
+      "out_per_1m": 1.2,
       "context": 262144
     },
     "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -1581,8 +1575,8 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "name": "Qwen: Qwen3.6 35B A3B",
-      "in_per_1m": 0.117,
-      "out_per_1m": 0.878,
+      "in_per_1m": 0.12,
+      "out_per_1m": 0.9,
       "context": 262144
     },
     "qwen/qwen3.6-27b": {
@@ -1623,8 +1617,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.8146,
-      "out_per_1m": 1.5369,
+      "in_per_1m": 0.8882,
+      "out_per_1m": 1.5082,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1665,8 +1659,8 @@
     },
     "z-ai/glm-5.1": {
       "name": "Z.ai: GLM 5.1",
-      "in_per_1m": 0.9394,
-      "out_per_1m": 2.9524,
+      "in_per_1m": 1.4,
+      "out_per_1m": 4.4,
       "context": 204800
     },
     "z-ai/glm-5.1:tee": {
@@ -1941,8 +1935,8 @@
     },
     "qwen/qwen3.5-397b-a17b": {
       "name": "Qwen: Qwen3.5 397B A17B",
-      "in_per_1m": 0.6,
-      "out_per_1m": 3.6,
+      "in_per_1m": 0.45,
+      "out_per_1m": 3,
       "context": 262144
     },
     "minimax/minimax-m2.5": {
@@ -2127,8 +2121,8 @@
     },
     "deepseek/deepseek-v3.2": {
       "name": "DeepSeek: DeepSeek V3.2",
-      "in_per_1m": 0.28,
-      "out_per_1m": 0.42,
+      "in_per_1m": 0.26,
+      "out_per_1m": 0.38,
       "context": 163840
     },
     "anthropic/claude-opus-4.5": {
