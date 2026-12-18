@@ -1,6 +1,18 @@
 {
-  "fetched": "2026-12-17T13:06:20.711Z",
+  "fetched": "2026-12-18T12:46:31.756Z",
   "models": {
+    "mistralai/mistral-5-flash": {
+      "name": "Mistral: Mistral 5 Flash",
+      "in_per_1m": 0.084,
+      "out_per_1m": 0.24,
+      "context": 1048576
+    },
+    "mistralai/mistral-5-nano": {
+      "name": "Mistral: Mistral 5 Nano",
+      "in_per_1m": 0.042,
+      "out_per_1m": 0.12,
+      "context": 1048576
+    },
     "google/lyria-4": {
       "name": "Google: Lyria 4",
       "in_per_1m": 0,
@@ -22,13 +34,19 @@
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "in_per_1m": 0.034,
-      "out_per_1m": 0.46,
+      "out_per_1m": 0.55,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "in_per_1m": 0.05,
       "out_per_1m": 0.15,
+      "context": 1048576
+    },
+    "deepseek/deepseek-v4.1-flash-1214:tee": {
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "in_per_1m": 0.6,
+      "out_per_1m": 1.45,
       "context": 1048576
     },
     "openai/gpt-6.3-astra": {
@@ -57,21 +75,21 @@
     },
     "qwen/qwen4-35b-a3b": {
       "name": "Qwen: Qwen4 35B A3B",
-      "in_per_1m": 0.02,
-      "out_per_1m": 0.15,
+      "in_per_1m": 0.06,
+      "out_per_1m": 0.36,
       "context": 1048576
     },
     "qwen/qwen4-35b-a3b:tee": {
       "name": "Qwen: Qwen4 35B A3B (TEE)",
-      "in_per_1m": 0.029,
-      "out_per_1m": 0.175,
+      "in_per_1m": 0.036,
+      "out_per_1m": 0.22,
       "context": 1048576
     },
     "minimax/minimax-m4": {
       "name": "MiniMax: MiniMax M4",
       "in_per_1m": 0.8,
       "out_per_1m": 3.1,
-      "context": 1000000
+      "context": 1048576
     },
     "~recursive/flint-latest:free": {
       "name": "Recursive: Flint Latest (free)",
@@ -93,14 +111,14 @@
     },
     "amazon/ergo-1.0": {
       "name": "Amazon Ergo",
-      "in_per_1m": 1,
-      "out_per_1m": 3,
+      "in_per_1m": 0.78,
+      "out_per_1m": 2.34,
       "context": 1048576
     },
     "amazon/ergo-1.0:tee": {
       "name": "Amazon Ergo (TEE)",
-      "in_per_1m": 0.6375,
-      "out_per_1m": 1.9875,
+      "in_per_1m": 0.85,
+      "out_per_1m": 2.65,
       "context": 1048576
     },
     "scaledown/toolcall:free": {
@@ -171,20 +189,20 @@
     },
     "thinkingmachines/inkling-2-mini": {
       "name": "Thinking Machines: Inkling 2 Mini",
-      "in_per_1m": 0.075,
-      "out_per_1m": 0.3,
+      "in_per_1m": 0.0248,
+      "out_per_1m": 0.099,
       "context": 1048576
     },
     "thinkingmachines/inkling-2-mini:tee": {
       "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-      "in_per_1m": 0.0241,
-      "out_per_1m": 0.0965,
+      "in_per_1m": 0.06,
+      "out_per_1m": 0.24,
       "context": 262144
     },
     "radixark/daisyrose-27b": {
       "name": "RadixArk: DaisyRose 27B",
-      "in_per_1m": 0.15,
-      "out_per_1m": 1.875,
+      "in_per_1m": 0.2,
+      "out_per_1m": 2.5,
       "context": 262144
     },
     "mistralai/pixtral-large-2502": {
@@ -459,8 +477,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "in_per_1m": 0.045,
-      "out_per_1m": 0.25,
+      "in_per_1m": 0.1,
+      "out_per_1m": 0.4,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -784,13 +802,13 @@
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
       "in_per_1m": 0.034,
-      "out_per_1m": 0.46,
+      "out_per_1m": 0.55,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest:tee": {
       "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-      "in_per_1m": 0.3,
-      "out_per_1m": 1.2,
+      "in_per_1m": 0.6,
+      "out_per_1m": 1.45,
       "context": 1048576
     },
     "inference-net/schematron-v2-turbo": {
@@ -889,12 +907,6 @@
       "out_per_1m": 3.45,
       "context": 262144
     },
-    "meta/muse-spark-1.3-contributor": {
-      "name": "Meta: Muse Spark 1.3 Contributor",
-      "in_per_1m": 0.1,
-      "out_per_1m": 0.2,
-      "context": 1048576
-    },
     "meta/muse-spark-1.3": {
       "name": "Meta: Muse Spark 1.3",
       "in_per_1m": 1.25,
@@ -933,8 +945,8 @@
     },
     "~z-ai/glm-flash-latest": {
       "name": "Z.ai: GLM Flash Latest",
-      "in_per_1m": 0.074,
-      "out_per_1m": 0.24,
+      "in_per_1m": 0.042,
+      "out_per_1m": 0.184,
       "context": 1048576
     },
     "~z-ai/glm-flash-latest:tee": {
@@ -951,8 +963,8 @@
     },
     "z-ai/glm-5.3-flash": {
       "name": "Z.ai: GLM 5.3 Flash",
-      "in_per_1m": 0.074,
-      "out_per_1m": 0.24,
+      "in_per_1m": 0.042,
+      "out_per_1m": 0.184,
       "context": 1048576
     },
     "z-ai/glm-5.3-flash:batch": {
@@ -965,12 +977,6 @@
       "name": "Z.ai: GLM 5.3 Flash (TEE)",
       "in_per_1m": 0.08,
       "out_per_1m": 0.5,
-      "context": 1048576
-    },
-    "meta/muse-spark-1.2-contributor": {
-      "name": "Meta: Muse Spark 1.2 Contributor",
-      "in_per_1m": 0.1,
-      "out_per_1m": 0.2,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash-vision-exp": {
@@ -1029,8 +1035,8 @@
     },
     "qwen/qwen3.8-27b": {
       "name": "Qwen: Qwen3.8 27B",
-      "in_per_1m": 0.45,
-      "out_per_1m": 3,
+      "in_per_1m": 0.04,
+      "out_per_1m": 1.35,
       "context": 1024000
     },
     "qwen/qwen3.8-27b:batch": {
@@ -1041,8 +1047,8 @@
     },
     "qwen/qwen3.8-27b:tee": {
       "name": "Qwen: Qwen3.8 27B (TEE)",
-      "in_per_1m": 0.06,
-      "out_per_1m": 1.25,
+      "in_per_1m": 0.075,
+      "out_per_1m": 1.56,
       "context": 262144
     },
     "google/gemini-3.7-flash": {
@@ -1581,14 +1587,14 @@
     },
     "qwen/qwen3.6-27b": {
       "name": "Qwen: Qwen3.6 27B",
-      "in_per_1m": 0.32,
+      "in_per_1m": 0.45,
       "out_per_1m": 3.2,
       "context": 262144
     },
     "qwen/qwen3.6-27b:tee": {
       "name": "Qwen: Qwen3.6 27B (TEE)",
-      "in_per_1m": 0.249,
-      "out_per_1m": 2.43,
+      "in_per_1m": 0.31,
+      "out_per_1m": 3.04,
       "context": 262144
     },
     "openai/gpt-5.5-pro": {
@@ -1671,8 +1677,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "in_per_1m": 0.09,
-      "out_per_1m": 0.27,
+      "in_per_1m": 0.0329,
+      "out_per_1m": 0.1206,
       "context": 262144
     },
     "google/gemma-4-26b-a4b-it:free": {
@@ -1683,8 +1689,8 @@
     },
     "google/gemma-4-26b-a4b-it:tee": {
       "name": "Google: Gemma 4 26B A4B  (TEE)",
-      "in_per_1m": 0.032,
-      "out_per_1m": 0.117,
+      "in_per_1m": 0.04,
+      "out_per_1m": 0.146,
       "context": 262144
     },
     "google/gemma-4-31b-it": {
@@ -1701,8 +1707,8 @@
     },
     "google/gemma-4-31b-it:tee": {
       "name": "Google: Gemma 4 31B (TEE)",
-      "in_per_1m": 0.096,
-      "out_per_1m": 0.296,
+      "in_per_1m": 0.12,
+      "out_per_1m": 0.37,
       "context": 131072
     },
     "qwen/qwen3.6-plus": {
@@ -1869,8 +1875,8 @@
     },
     "qwen/qwen3.5-27b:tee": {
       "name": "Qwen: Qwen3.5-27B (TEE)",
-      "in_per_1m": 0.18,
-      "out_per_1m": 1.5,
+      "in_per_1m": 0.225,
+      "out_per_1m": 1.88,
       "context": 262144
     },
     "qwen/qwen3.5-122b-a10b": {
@@ -2007,8 +2013,8 @@
     },
     "z-ai/glm-4.7": {
       "name": "Z.ai: GLM 4.7",
-      "in_per_1m": 0.4,
-      "out_per_1m": 1.75,
+      "in_per_1m": 0.6,
+      "out_per_1m": 2.2,
       "context": 202752
     },
     "google/gemini-3-flash-preview": {
@@ -2431,12 +2437,6 @@
       "out_per_1m": 1.2,
       "context": 262144
     },
-    "morph/morph-v3-fast:batch": {
-      "name": "Morph: Morph V3 Fast (batch)",
-      "in_per_1m": 0.4,
-      "out_per_1m": 0.6,
-      "context": 81920
-    },
     "mistralai/mistral-small-3.2-24b-instruct": {
       "name": "Mistral: Mistral Small 3.2 24B",
       "in_per_1m": 0.075,
@@ -2625,8 +2625,8 @@
     },
     "deepseek/deepseek-chat": {
       "name": "DeepSeek: DeepSeek V3",
-      "in_per_1m": 0.2574,
-      "out_per_1m": 1.0287,
+      "in_per_1m": 0.32,
+      "out_per_1m": 0.89,
       "context": 163840
     },
     "cohere/command-r7b-12-2024": {
