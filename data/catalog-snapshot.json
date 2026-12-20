@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T12:08:59.858Z",
+  "fetched": "2026-12-20T12:17:52.599Z",
   "models": {
     "prime-intellect/intellect-4": {
       "name": "Prime Intellect: INTELLECT-4",
@@ -75,7 +75,7 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "in_per_1m": 0.15,
+      "in_per_1m": 0.034,
       "out_per_1m": 0.6,
       "context": 1048576
     },
@@ -159,8 +159,8 @@
     },
     "amazon/ergo-1.0": {
       "name": "Amazon Ergo",
-      "in_per_1m": 0.78,
-      "out_per_1m": 2.34,
+      "in_per_1m": 1,
+      "out_per_1m": 3,
       "context": 1048576
     },
     "amazon/ergo-1.0:batch": {
@@ -525,8 +525,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "in_per_1m": 0.1,
-      "out_per_1m": 0.4,
+      "in_per_1m": 0.098,
+      "out_per_1m": 0.294,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -849,7 +849,7 @@
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "in_per_1m": 0.15,
+      "in_per_1m": 0.034,
       "out_per_1m": 0.6,
       "context": 1048576
     },
@@ -1917,8 +1917,8 @@
     },
     "qwen/qwen3.5-35b-a3b": {
       "name": "Qwen: Qwen3.5-35B-A3B",
-      "in_per_1m": 0.065,
-      "out_per_1m": 0.75,
+      "in_per_1m": 0.15,
+      "out_per_1m": 1,
       "context": 262144
     },
     "qwen/qwen3.5-27b": {
@@ -2602,7 +2602,7 @@
     "google/gemma-3-27b-it": {
       "name": "Google: Gemma 3 27B",
       "in_per_1m": 0.08,
-      "out_per_1m": 0.16,
+      "out_per_1m": 0.45,
       "context": 131072
     },
     "thedrummer/skyfall-36b-v2": {
