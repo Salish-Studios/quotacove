@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T13:53:52.304Z",
+  "fetched": "2026-12-25T13:48:03.844Z",
   "models": {
     "tencent/hy4.1-flash": {
       "name": "Tencent: Hy4.1 flash",
@@ -117,14 +117,14 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "in_per_1m": 0.02,
-      "out_per_1m": 0.1,
+      "in_per_1m": 0.013,
+      "out_per_1m": 0.21,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "in_per_1m": 0.028,
-      "out_per_1m": 0.108,
+      "in_per_1m": 0.027,
+      "out_per_1m": 0.159,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -915,14 +915,14 @@
     },
     "~deepseek/deepseek-pro-latest": {
       "name": "DeepSeek: DeepSeek Pro Latest",
-      "in_per_1m": 0.66,
-      "out_per_1m": 1.98,
+      "in_per_1m": 1.32,
+      "out_per_1m": 3.96,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "in_per_1m": 0.02,
-      "out_per_1m": 0.1,
+      "in_per_1m": 0.013,
+      "out_per_1m": 0.21,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest:tee": {
@@ -1143,8 +1143,8 @@
     },
     "z-ai/glm-5.3": {
       "name": "Z.ai: GLM 5.3",
-      "in_per_1m": 0.0774,
-      "out_per_1m": 1.554,
+      "in_per_1m": 0.45,
+      "out_per_1m": 2,
       "context": 1048576
     },
     "z-ai/glm-5.3:batch": {
@@ -1209,8 +1209,8 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "in_per_1m": 0.66,
-      "out_per_1m": 1.98,
+      "in_per_1m": 1.32,
+      "out_per_1m": 3.96,
       "context": 1048576
     },
     "x-ai/grok-4.6": {
@@ -1353,8 +1353,8 @@
     },
     "moonshotai/kimi-k3:tee": {
       "name": "MoonshotAI: Kimi K3 (TEE)",
-      "in_per_1m": 1.85,
-      "out_per_1m": 9.5,
+      "in_per_1m": 2.3,
+      "out_per_1m": 12,
       "context": 1048576
     },
     "meta/muse-spark-1.1": {
@@ -1683,8 +1683,8 @@
     },
     "~moonshotai/kimi-latest:tee": {
       "name": "MoonshotAI: Kimi Latest (TEE)",
-      "in_per_1m": 1.85,
-      "out_per_1m": 9.5,
+      "in_per_1m": 2.3,
+      "out_per_1m": 12,
       "context": 1048576
     },
     "~google/gemini-flash-latest": {
@@ -1756,7 +1756,7 @@
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "in_per_1m": 0.89,
-      "out_per_1m": 1.5016,
+      "out_per_1m": 1.5069,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1827,8 +1827,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "in_per_1m": 0.2,
-      "out_per_1m": 0.4,
+      "in_per_1m": 0.069,
+      "out_per_1m": 0.115,
       "context": 262144
     },
     "google/gemma-4-31b-it:free": {
