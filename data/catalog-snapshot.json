@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T16:40:42.891Z",
+  "fetched": "2026-12-29T15:01:04.039Z",
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -135,13 +135,13 @@
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "in_per_1m": 0.02,
-      "out_per_1m": 0.1,
+      "in_per_1m": 0.015,
+      "out_per_1m": 0.06,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1214:batch": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "in_per_1m": 0.023,
+      "in_per_1m": 0.038,
       "out_per_1m": 0.135,
       "context": 1048576
     },
@@ -447,8 +447,8 @@
     },
     "thinkingmachines/inkling-2-small": {
       "name": "Thinking Machines: Inkling 2 Small",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.5,
+      "in_per_1m": 0.19,
+      "out_per_1m": 1.5,
       "context": 1048576
     },
     "thinkingmachines/inkling-2-small:tee": {
@@ -609,8 +609,8 @@
     },
     "minimax/minimax-m3.1-flash": {
       "name": "MiniMax: MiniMax M3.1 Flash",
-      "in_per_1m": 0.075,
-      "out_per_1m": 0.3,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.6,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -939,8 +939,8 @@
     },
     "~deepseek/deepseek-flash-latest": {
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "in_per_1m": 0.02,
-      "out_per_1m": 0.1,
+      "in_per_1m": 0.015,
+      "out_per_1m": 0.06,
       "context": 1048576
     },
     "~deepseek/deepseek-flash-latest:tee": {
@@ -1833,8 +1833,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "in_per_1m": 0.08,
-      "out_per_1m": 0.133,
+      "in_per_1m": 0.083,
+      "out_per_1m": 0.139,
       "context": 262144
     },
     "google/gemma-4-31b-it:free": {
@@ -2475,8 +2475,8 @@
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.6,
+      "in_per_1m": 0.07,
+      "out_per_1m": 0.28,
       "context": 262144
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
@@ -2517,14 +2517,14 @@
     },
     "qwen/qwen3-235b-a22b-2507": {
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "in_per_1m": 0.14,
-      "out_per_1m": 0.8,
+      "in_per_1m": 0.09,
+      "out_per_1m": 0.55,
       "context": 262144
     },
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
       "name": "Venice: Uncensored",
-      "in_per_1m": 0.2,
-      "out_per_1m": 0.9,
+      "in_per_1m": 0.1,
+      "out_per_1m": 0.45,
       "context": 128000
     },
     "tngtech/deepseek-r1t2-chimera": {
