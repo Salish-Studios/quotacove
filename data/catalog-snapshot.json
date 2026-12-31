@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T14:20:17.982Z",
+  "fetched": "2026-12-31T14:32:40.433Z",
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -183,8 +183,8 @@
     },
     "qwen/qwen4-35b-a3b": {
       "name": "Qwen: Qwen4 35B A3B",
-      "in_per_1m": 0.06,
-      "out_per_1m": 0.36,
+      "in_per_1m": 0.02,
+      "out_per_1m": 0.15,
       "context": 1048576
     },
     "qwen/qwen4-35b-a3b:batch": {
@@ -231,8 +231,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "in_per_1m": 0.496,
-      "out_per_1m": 1.451,
+      "in_per_1m": 0.468,
+      "out_per_1m": 1.403,
       "context": 1048576
     },
     "amazon/ergo-1.0:tee": {
@@ -639,8 +639,8 @@
     },
     "reflection/beam-1.0-501b-a23b": {
       "name": "Reflection: Beam 1.0 501B A23B",
-      "in_per_1m": 0.125,
-      "out_per_1m": 0.4,
+      "in_per_1m": 0.26,
+      "out_per_1m": 1,
       "context": 1048576
     },
     "prism-ml/ternary-bonsai-2-9b": {
@@ -1191,8 +1191,8 @@
     },
     "qwen/qwen3.8-27b:batch": {
       "name": "Qwen: Qwen3.8 27B (batch)",
-      "in_per_1m": 0.16,
-      "out_per_1m": 2,
+      "in_per_1m": 0.12,
+      "out_per_1m": 1.5,
       "context": 262144
     },
     "qwen/qwen3.8-27b:tee": {
@@ -1761,8 +1761,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "in_per_1m": 0.9,
-      "out_per_1m": 1.7,
+      "in_per_1m": 1.3,
+      "out_per_1m": 2.6,
       "context": 1048576
     },
     "deepseek/deepseek-v4-flash": {
@@ -1833,8 +1833,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "in_per_1m": 0.061,
-      "out_per_1m": 0.103,
+      "in_per_1m": 0.059,
+      "out_per_1m": 0.098,
       "context": 262144
     },
     "google/gemma-4-31b-it:free": {
@@ -2461,18 +2461,6 @@
       "out_per_1m": 75,
       "context": 200000
     },
-    "mistralai/codestral-2508": {
-      "name": "Mistral: Codestral 2508",
-      "in_per_1m": 0.3,
-      "out_per_1m": 0.9,
-      "context": 256000
-    },
-    "mistralai/codestral-2508:batch": {
-      "name": "Mistral: Codestral 2508 (batch)",
-      "in_per_1m": 0.15,
-      "out_per_1m": 0.45,
-      "context": 256000
-    },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "in_per_1m": 0.07,
@@ -2643,8 +2631,8 @@
     },
     "google/gemma-3-4b-it": {
       "name": "Google: Gemma 3 4B",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.1,
+      "in_per_1m": 0.04,
+      "out_per_1m": 0.05,
       "context": 131072
     },
     "google/gemma-3-12b-it": {
@@ -2724,12 +2712,6 @@
       "in_per_1m": 1,
       "out_per_1m": 1,
       "context": 127072
-    },
-    "microsoft/phi-4": {
-      "name": "Microsoft: Phi 4",
-      "in_per_1m": 0.07,
-      "out_per_1m": 0.14,
-      "context": 16384
     },
     "deepseek/deepseek-chat": {
       "name": "DeepSeek: DeepSeek V3",
