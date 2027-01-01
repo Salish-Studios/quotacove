@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T14:32:40.433Z",
+  "fetched": "2027-01-01T14:57:57.247Z",
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -223,6 +223,12 @@
       "out_per_1m": 4.4,
       "context": 1048576
     },
+    "z-ai/glm-5.4:tee": {
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "in_per_1m": 1.4,
+      "out_per_1m": 4.4,
+      "context": 262144
+    },
     "amazon/ergo-1.0": {
       "name": "Amazon Ergo",
       "in_per_1m": 1,
@@ -231,8 +237,8 @@
     },
     "amazon/ergo-1.0:batch": {
       "name": "Amazon Ergo (batch)",
-      "in_per_1m": 0.468,
-      "out_per_1m": 1.403,
+      "in_per_1m": 0.409,
+      "out_per_1m": 1.226,
       "context": 1048576
     },
     "amazon/ergo-1.0:tee": {
@@ -999,8 +1005,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "in_per_1m": 0.05,
-      "out_per_1m": 0.24,
+      "in_per_1m": 0.13,
+      "out_per_1m": 0.59,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash:batch": {
@@ -1053,14 +1059,14 @@
     },
     "google/gemini-3.8-flash": {
       "name": "Google: Gemini 3.8 Flash",
-      "in_per_1m": 0.825,
-      "out_per_1m": 4.125,
+      "in_per_1m": 1.65,
+      "out_per_1m": 8.25,
       "context": 1048576
     },
     "google/gemini-3.8-flash:batch": {
       "name": "Google: Gemini 3.8 Flash (batch)",
-      "in_per_1m": 0.375,
-      "out_per_1m": 1.875,
+      "in_per_1m": 0.75,
+      "out_per_1m": 3.75,
       "context": 1048576
     },
     "anthropic/claude-fable-5.1": {
@@ -1149,9 +1155,9 @@
     },
     "~z-ai/glm-latest:tee": {
       "name": "Z.ai: GLM Latest (TEE)",
-      "in_per_1m": 1.8,
-      "out_per_1m": 5.75,
-      "context": 1048576
+      "in_per_1m": 1.4,
+      "out_per_1m": 4.4,
+      "context": 262144
     },
     "tencent/hy-mt2-7b": {
       "name": "Tencent: Hy-MT2-7B",
@@ -1203,14 +1209,14 @@
     },
     "google/gemini-3.7-flash": {
       "name": "Google: Gemini 3.7 Flash",
-      "in_per_1m": 0.75,
-      "out_per_1m": 3.75,
+      "in_per_1m": 1.5,
+      "out_per_1m": 7.5,
       "context": 1048576
     },
     "google/gemini-3.7-flash:batch": {
       "name": "Google: Gemini 3.7 Flash (batch)",
-      "in_per_1m": 0.375,
-      "out_per_1m": 1.875,
+      "in_per_1m": 0.75,
+      "out_per_1m": 3.75,
       "context": 1048576
     },
     "bytedance-seed/seed-2-1-turbo": {
@@ -1329,14 +1335,14 @@
     },
     "google/gemini-3.6-flash": {
       "name": "Google: Gemini 3.6 Flash",
-      "in_per_1m": 0.75,
-      "out_per_1m": 3.75,
+      "in_per_1m": 1.5,
+      "out_per_1m": 7.5,
       "context": 1048576
     },
     "google/gemini-3.6-flash:batch": {
       "name": "Google: Gemini 3.6 Flash (batch)",
-      "in_per_1m": 0.375,
-      "out_per_1m": 1.875,
+      "in_per_1m": 0.75,
+      "out_per_1m": 3.75,
       "context": 1048576
     },
     "google/gemini-3.5-flash-lite": {
@@ -1725,7 +1731,7 @@
     },
     "qwen/qwen3.6-27b": {
       "name": "Qwen: Qwen3.6 27B",
-      "in_per_1m": 0.45,
+      "in_per_1m": 0.32,
       "out_per_1m": 3.2,
       "context": 262144
     },
@@ -1833,8 +1839,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "in_per_1m": 0.059,
-      "out_per_1m": 0.098,
+      "in_per_1m": 0.079,
+      "out_per_1m": 0.132,
       "context": 262144
     },
     "google/gemma-4-31b-it:free": {
@@ -1989,8 +1995,8 @@
     },
     "qwen/qwen3.5-27b": {
       "name": "Qwen: Qwen3.5-27B",
-      "in_per_1m": 0.26,
-      "out_per_1m": 2.6,
+      "in_per_1m": 0.195,
+      "out_per_1m": 1.56,
       "context": 262144
     },
     "qwen/qwen3.5-27b:tee": {
@@ -2307,8 +2313,8 @@
     },
     "openai/gpt-oss-safeguard-20b": {
       "name": "OpenAI: gpt-oss-safeguard-20b",
-      "in_per_1m": 0.17,
-      "out_per_1m": 0.36,
+      "in_per_1m": 0.07,
+      "out_per_1m": 0.2,
       "context": 131072
     },
     "anthropic/claude-haiku-4.5": {
