@@ -1,6 +1,12 @@
 {
-  "fetched": "2027-01-01T14:57:57.247Z",
+  "fetched": "2027-01-02T13:44:39.203Z",
   "models": {
+    "river/river-1-base": {
+      "name": "River: River-1 Base",
+      "in_per_1m": 0.5,
+      "out_per_1m": 2.5,
+      "context": 1048576
+    },
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
       "in_per_1m": 0.3,
@@ -99,14 +105,14 @@
     },
     "mistralai/mistral-5-flash": {
       "name": "Mistral: Mistral 5 Flash",
-      "in_per_1m": 0.084,
-      "out_per_1m": 0.24,
+      "in_per_1m": 0.168,
+      "out_per_1m": 0.48,
       "context": 1048576
     },
     "mistralai/mistral-5-nano": {
       "name": "Mistral: Mistral 5 Nano",
-      "in_per_1m": 0.042,
-      "out_per_1m": 0.12,
+      "in_per_1m": 0.084,
+      "out_per_1m": 0.24,
       "context": 1048576
     },
     "nex-agi/nex-ic": {
@@ -823,6 +829,12 @@
       "out_per_1m": 6,
       "context": 262144
     },
+    "upstage/solar-mini4": {
+      "name": "Upstage: Solar Mini 4",
+      "in_per_1m": 0.05,
+      "out_per_1m": 0.2,
+      "context": 524288
+    },
     "cohere/command-a-plus": {
       "name": "Cohere: Command A+",
       "in_per_1m": 0.3,
@@ -1005,8 +1017,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "in_per_1m": 0.13,
-      "out_per_1m": 0.59,
+      "in_per_1m": 0.05,
+      "out_per_1m": 0.24,
       "context": 1048576
     },
     "deepseek/deepseek-v4.1-flash:batch": {
@@ -1809,8 +1821,8 @@
     },
     "z-ai/glm-5.1": {
       "name": "Z.ai: GLM 5.1",
-      "in_per_1m": 1.95,
-      "out_per_1m": 6.2,
+      "in_per_1m": 1.19,
+      "out_per_1m": 3.74,
       "context": 204800
     },
     "z-ai/glm-5.1:tee": {
@@ -1821,8 +1833,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Google: Gemma 4 26B A4B ",
-      "in_per_1m": 0.0455,
-      "out_per_1m": 0.221,
+      "in_per_1m": 0.0329,
+      "out_per_1m": 0.1206,
       "context": 262144
     },
     "google/gemma-4-26b-a4b-it:free": {
@@ -1839,8 +1851,8 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Google: Gemma 4 31B",
-      "in_per_1m": 0.079,
-      "out_per_1m": 0.132,
+      "in_per_1m": 0.083,
+      "out_per_1m": 0.14,
       "context": 262144
     },
     "google/gemma-4-31b-it:free": {
@@ -2469,8 +2481,8 @@
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "in_per_1m": 0.07,
-      "out_per_1m": 0.28,
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.6,
       "context": 262144
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
@@ -2817,8 +2829,8 @@
     },
     "meta-llama/llama-3.1-8b-instruct": {
       "name": "Meta: Llama 3.1 8B Instruct",
-      "in_per_1m": 0.02,
-      "out_per_1m": 0.04,
+      "in_per_1m": 0.05,
+      "out_per_1m": 0.08,
       "context": 131072
     },
     "mistralai/mistral-nemo": {
